@@ -16,6 +16,7 @@
 | [0051-n-queens](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0073-set-matrix-zeroes) |
@@ -115,6 +116,7 @@
 | ------- |
 | [0015-3sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0056-merge-intervals) |
 | [0268-missing-number](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -271,6 +273,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0455-assign-cookies) |
 ## Knapsack Problem
 |  |
