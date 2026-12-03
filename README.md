@@ -37,6 +37,7 @@
 | [0268-missing-number](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0322-coin-change) |
+| [0410-split-array-largest-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -106,6 +107,7 @@
 | [0035-search-insert-position](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0268-missing-number) |
+| [0410-split-array-largest-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -153,6 +155,7 @@
 | [0198-house-robber](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0322-coin-change) |
+| [0410-split-array-largest-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0494-target-sum) |
@@ -199,6 +202,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0410-split-array-largest-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/adityagawade2772/Python-Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -273,6 +277,7 @@
 | [0045-jump-game-ii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0134-gas-station) |
+| [0410-split-array-largest-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0455-assign-cookies) |
