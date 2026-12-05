@@ -44,6 +44,7 @@
 | [0435-non-overlapping-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0455-assign-cookies) |
+| [0474-ones-and-zeroes](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -165,6 +166,7 @@
 | [0410-split-array-largest-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0474-ones-and-zeroes](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0542-01-matrix) |
 | [0790-domino-and-tromino-tiling](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0790-domino-and-tromino-tiling) |
@@ -193,6 +195,7 @@
 | [0076-minimum-window-substring](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0127-word-ladder) |
+| [0474-ones-and-zeroes](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0474-ones-and-zeroes) |
 | [1143-longest-common-subsequence](https://github.com/adityagawade2772/Python-Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Sliding Window
 |  |
@@ -302,11 +305,13 @@
 | ------- |
 | [0322-coin-change](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0494-target-sum) |
 ## Tree
 |  |
