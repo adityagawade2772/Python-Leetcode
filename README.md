@@ -454,4 +454,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/adityagawade2772/Python-Leetcode/tree/master/1143-longest-common-subsequence) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/adityagawade2772/Python-Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
