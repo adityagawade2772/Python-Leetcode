@@ -1,16 +1,14 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        left = 0
-        right = len(s) - 1
-        while left < right:
-            while left <  right and not s[left].isalnum():# isalnum is bultin method that return true or false like true = A a 5 false = "!"  " " "-"
-                left += 1
+        s ="".join(char for char in s if char.isalnum())
+        s =s.lower()
 
-            while left < right and not s[right].isalnum():
-                right -=1
-            if s[left].lower() != s[right].lower():
+        low =0
+        high = len(s)-1
+        while low < high:
+            if s[low]!= s[high]:
                 return False
-            left += 1
-            right -= 1
-        return True
-        
+            low +=1 
+            high -= 1
+
+        return True        
