@@ -30,6 +30,7 @@
 | [0136-single-number](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0169-majority-element](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
@@ -96,6 +97,7 @@
 | [0127-word-ladder](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0142-linked-list-cycle-ii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0268-missing-number) |
@@ -136,6 +138,7 @@
 | [0015-3sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0056-merge-intervals) |
+| [0169-majority-element](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -149,6 +152,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -460,4 +464,12 @@
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/adityagawade2772/Python-Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/adityagawade2772/Python-Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
